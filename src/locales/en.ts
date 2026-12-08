@@ -14,7 +14,7 @@ export default {
   cv: {
     summary: "Professional Summary",
     summaryBody:
-      "Software Engineer with 10 years of experience building software solutions across mobile, web and desktop. Passionate about learning and clean architecture. Currently pursuing a postgraduate degree in IA Engineering for Developers at FIAP. Specialized in Flutter, Angular, Go, React and real-time systems, with experience leading development on high-traffic applications serving millions of users.",
+      "Software Engineer with experience building software solutions across mobile, web and desktop. Passionate about learning and clean architecture. Currently pursuing a postgraduate degree in IA Engineering for Developers at FIAP. Specialized in Flutter, Angular, Go, React and real-time systems, with experience leading development on high-traffic applications serving millions of users.",
     skills: "Technical Skills",
     skillCategories: {
       languages: "Programming Languages",
@@ -107,10 +107,10 @@ export default {
       },
       wowe: {
         name: "Wowe",
-        role: "Software Engineer (Go/Flutter/Angular)",
+        role: "Software Engineer (Go/React/Flutter)",
         time: "Nov/2023 - Aug/2024",
         description:
-          "Built 100% of the backend (Go and GraphQL) and 100% of the frontend (Angular and Flutter) for a social network app for sharing experiences and trends, using clean architecture on both sides. The project used tools such as GraphQL, Google Places, and Elasticsearch, among others, with full GraphQL and WebSocket integration and Google Cloud Run for deployment and service consumption.",
+          "I built 100% of the backend (Go and GraphQL) and 100% of the frontend (React and Flutter) for a social network app for sharing experiences and trends, using clean architecture on both sides. The project used tools such as GraphQL, Google Places, and Elasticsearch, among others, with full Apollo GraphQL integration, Push Notifications, and WebSocket for some features, plus Google Cloud for deployment and consumption of services such as Places, Cloud Run, Cloud Storage, and Firebase. I also integrated OpenAI to filter posts, images, and videos with the Moderation API.",
       },
       viva: {
         name: "Viva Translate",

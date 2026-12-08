@@ -14,7 +14,7 @@ export default {
   cv: {
     summary: "Resumo profissional",
     summaryBody:
-      "Engenheiro de software com 10 anos de experiência construindo soluções de software para mobile, web e desktop. Apaixonado por aprender e por arquitetura limpa. Atualmente curso pós-graduação em Inteligência Artificial para Desenvolvedores na FIAP. Especializado em Flutter, Angular, Go, React e sistemas em tempo real, com experiência liderando o desenvolvimento de aplicações de alto tráfego que atendem milhões de usuários.",
+      "Engenheiro de software com experiência construindo soluções de software para mobile, web e desktop. Apaixonado por aprender e por arquitetura limpa. Atualmente curso pós-graduação em Inteligência Artificial para Desenvolvedores na FIAP. Especializado em Flutter, Angular, Go, React e sistemas em tempo real, com experiência liderando o desenvolvimento de aplicações de alto tráfego que atendem milhões de usuários.",
     skills: "Habilidades técnicas",
     skillCategories: {
       languages: "Linguagens de programação",
@@ -107,10 +107,10 @@ export default {
       },
       wowe: {
         name: "Wowe",
-        role: "Engenheiro de Software (Go/Flutter/Angular)",
+        role: "Engenheiro de Software (Go/React/Flutter)",
         time: "Nov/2023 - Ago/2024",
         description:
-          "Desenvolvi 100% do backend (Go e GraphQL) e 100% do frontend (Angular e Flutter) de um app de rede social para compartilhar experiências e trendings, utilizando arquitetura limpa em ambas as frentes. Projeto baseado com o uso de ferramentas como GraphQL, Google Places, Elasticsearch, entre outros, integração completa com GraphQL e WebSocket e uso de Google Cloud Run para deploy e consumo de serviços.",
+          "Desenvolvi 100% do backend (Go e GraphQL) e 100% do frontend (React e Flutter) de um app de rede social para compartilhar experiências e trendings, utilizando arquitetura limpa em ambas as frentes. Projeto baseado com o uso de ferramentas como GraphQL, Google Places, Elasticsearch, entre outros, integração completa com Apollo GraphQL, Push Notifications e WebSocket para algumas features, alem de uso de Google Cloud para deploy e consumo de serviços como Places, Cloud Run, Cloud Storage e Firebase. Houve também a integração com OpenIA para filtro deposts, imagens e vídeos com a Moderation API.",
       },
       viva: {
         name: "Viva Translate",
